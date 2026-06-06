@@ -7,24 +7,24 @@ Siga os passos abaixo para configurar e rodar o projeto em seu ambiente local.
 
 ### 1️⃣ Clonar o repositório
 
-```bash
-git clone https://github.com/gabrielschiessl/DT_Money/tree/main
+```sh
+git clone https://github.com/gabrielschiessl/DT_Money.git
 ```
 
 ### 2️⃣ Instalar as dependências
 
 Utilize o gerenciador de pacotes **npm** para instalar todas as dependências do projeto:
 
-```bash
+```sh
 cd dt-money-backend
-npm run install:all
+npm i
 ```
 
 ### 3️⃣ Rodar as migrations
 
 Execute o comando abaixo para criar as tabelas no banco de dados:
 
-```bash
+```sh
 npm run migration:run
 ```
 
@@ -43,7 +43,8 @@ Para acessar a documentação `http://localhost:3001/docs`.
 
 Agora, abra um segundo terminal, sem fechar o que está rodando o backend, e execute o comando para rodar o frontend:
 
-```bash
+```sh
 cd dt-money-app
+npm install expo
 npx expo run:android
 ```
